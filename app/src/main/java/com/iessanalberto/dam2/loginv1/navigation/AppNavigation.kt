@@ -15,7 +15,10 @@ fun AppNavigation(){
             LoginScreen(
                 onLoginSuccess = {navController.navigate(AppScreens.MenuScreen.route)}
                 ) }
-        composable(route = AppScreens.MenuScreen.route){ MenuScreen(navController = navController) }
+        composable(route = AppScreens.MenuScreen.route){ MenuScreen(
+            navController = navController
+
+        ) }
     }
 }
 

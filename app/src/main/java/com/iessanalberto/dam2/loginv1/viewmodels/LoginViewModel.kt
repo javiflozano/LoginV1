@@ -77,7 +77,7 @@ class LoginViewModel : ViewModel() {
 
 
     }
-    fun otraConexion(){
+        fun otraConexion(){
         _loginState.update { it.copy(isLoading = true) }
         viewModelScope.launch {
             val currentState = _loginState.value
@@ -109,5 +109,9 @@ class LoginViewModel : ViewModel() {
                 ) }
             }
         }
+    }
+    fun resetPassword(){
+        auth.sendPasswordResetEmail(_loginState.value.usuario)
+
     }
 }

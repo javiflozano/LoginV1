@@ -48,10 +48,13 @@ dependencies {
     implementation(libs.androidx.lifecycle.runtime.ktx)
     // Navegación
     implementation ("androidx.navigation:navigation-compose:2.10.2")
-    // Firebase
+    // Firebase auth
     implementation(platform("com.google.firebase:firebase-bom:31.0.0"))
     implementation("com.google.firebase:firebase-analytics")
     implementation ("com.google.firebase:firebase-auth-ktx")
+    // Firestore
+    implementation("com.google.firebase:firebase-firestore:27.2.0")
+
     testImplementation(libs.junit)
     androidTestImplementation(platform(libs.androidx.compose.bom))
     androidTestImplementation(libs.androidx.compose.ui.test.junit4)
